@@ -6,7 +6,7 @@ POP-SCOPE is a calculator that organizes published outcomes after pelvic organ p
 
 ## Using the calculator
 
-1. Enter age, body mass index, the available POP-Q measurements, and current smoking status. Complete levator avulsion is optional.
+1. Enter age, body mass index, the available POP-Q measurements, and smoking status, if known. Complete levator avulsion is optional.
 2. Select **Calculate** to view estimates for procedures and time points supported by the evidence.
 3. Open the Curves panel to view supported trajectories. The All Curves panel displays the six curves included in the online calculator.
 
@@ -14,7 +14,7 @@ The calculator uses published aggregate results. It does not contain individual 
 
 ## Patient profile scenarios
 
-For supported estimates, the calculator can show an exploratory scenario based on published associations for body mass index, POP-Q Ba, age, and current smoking. Overall POP-Q stage is not used: its published association was imprecise and carries overlapping anatomical information with Ba. Other POP-Q points can be entered for clinical context, but they do not affect the calculation. An optional levator avulsion scenario applies evidence about anatomical recurrence to a clinical composite and should be interpreted separately.
+For supported estimates, the calculator can show an exploratory scenario based on published associations for body mass index, POP-Q Ba, and age. The smoking association is applied only when current smoking is set to Yes; Not specified adds no smoking adjustment. Overall POP-Q stage is not used: its published association was imprecise and carries overlapping anatomical information with Ba. Other POP-Q points can be entered for clinical context, but they do not affect the calculation. An optional levator avulsion scenario applies evidence about anatomical recurrence to a clinical composite and should be interpreted separately.
 
 These scenarios are not calibrated predictions for an individual patient. They do not estimate the effect of a procedure for a particular patient and do not rank operations. They are intended for research and clinical discussion, alongside clinical judgment.
 
@@ -29,4 +29,4 @@ The calculator is an exploratory research tool. It has not been validated for in
 
 ## Version and reproducibility
 
-Calculator release **v1.0.2** uses the R38 literature model. Published aggregate inputs, distributed draws, R and Stan scripts, and the recorded browser checks are available in [reproducibility](reproducibility/README.md). The [versioned snapshot](https://github.com/MattMartUniTO/POP-SCOPE/tree/v1.0.2) can be [downloaded as a ZIP](https://github.com/MattMartUniTO/POP-SCOPE/archive/refs/tags/v1.0.2.zip). No clinical patient records are included.
+Calculator release **v1.0.3** uses the R38 literature model. Published aggregate inputs, distributed draws, R and Stan scripts, and the recorded browser checks are available in [reproducibility](reproducibility/README.md). The [versioned snapshot](https://github.com/MattMartUniTO/POP-SCOPE/tree/v1.0.3) can be [downloaded as a ZIP](https://github.com/MattMartUniTO/POP-SCOPE/archive/refs/tags/v1.0.3.zip). No clinical patient records are included.
