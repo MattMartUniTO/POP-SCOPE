@@ -8,7 +8,7 @@ POP-SCOPE is a calculator that organizes published outcomes after pelvic organ p
 
 1. Enter age, body mass index, the available POP-Q measurements, and current smoking status. Complete levator avulsion is optional.
 2. Select **Calculate** to view estimates for procedures and time points supported by the evidence.
-3. Open the Curves panel to view supported trajectories. The All Curves panel displays all seven curves together.
+3. Open the Curves panel to view supported trajectories. The All Curves panel displays the six curves included in the online calculator.
 
 The calculator uses published aggregate results. It does not contain individual trial records or local patient data.
 
@@ -21,7 +21,7 @@ These scenarios are not calibrated predictions for an individual patient. They d
 ## Reading the results
 
 - The available estimates come from different studies and may use different definitions of failure. They should not be read as one common measure of recurrence.
-- The seven curves are model reconstructions from repeated estimates reported by OPTIMAL, SUPeR, and Menefee et al. Each source used its own definition of clinical composite failure and its own patient group.
+- The online calculator displays two OPTIMAL curves, two SUPeR curves, and two Menefee curves (sacrocolpopexy and transvaginal mesh). It omits the Menefee pooled native-tissue curve. Each source used its own definition of clinical composite failure and its own patient group.
 - Values between published assessment times are reconstructed by the model; they were not observed at every month. The all curves panel shows median lines without uncertainty bands.
 - An uncertainty interval describes uncertainty in the estimate; it does not show the range of outcomes expected for an individual patient.
 
@@ -29,4 +29,4 @@ The calculator is an exploratory research tool. It has not been validated for in
 
 ## Version and reproducibility
 
-Calculator release **v1.0.1** uses the R38 literature model. Published aggregate inputs, distributed draws, R and Stan scripts, and the recorded browser checks are available in [reproducibility](reproducibility/README.md). The [versioned snapshot](https://github.com/MattMartUniTO/POP-SCOPE/tree/v1.0.1) can be [downloaded as a ZIP](https://github.com/MattMartUniTO/POP-SCOPE/archive/refs/tags/v1.0.1.zip). No clinical patient records are included.
+Calculator release **v1.0.2** uses the R38 literature model. Published aggregate inputs, distributed draws, R and Stan scripts, and the recorded browser checks are available in [reproducibility](reproducibility/README.md). The [versioned snapshot](https://github.com/MattMartUniTO/POP-SCOPE/tree/v1.0.2) can be [downloaded as a ZIP](https://github.com/MattMartUniTO/POP-SCOPE/archive/refs/tags/v1.0.2.zip). No clinical patient records are included.
